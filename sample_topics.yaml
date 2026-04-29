@@ -1,0 +1,10 @@
+topics:
+  default:
+    topic: "AI同士が協力する未来について"
+    turns: 6
+  festival_stage:
+    topic: "学園祭ステージでAI同士が会話する演出の面白さと注意点"
+    turns: 6
+  online_university:
+    topic: "オンライン大学は学び方をどう変えるのか"
+    turns: 8
